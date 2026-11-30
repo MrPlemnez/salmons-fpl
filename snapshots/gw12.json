@@ -1,0 +1,62 @@
+{
+ "gw": 12,
+ "saved": "2026-11-30T15:22:58.398487+00:00",
+ "table": [
+  {
+   "id": 37816,
+   "name": "Ben",
+   "rank": 1,
+   "gw": 51,
+   "total": 618
+  },
+  {
+   "id": 37822,
+   "name": "Jonny",
+   "rank": 2,
+   "gw": 31,
+   "total": 541
+  },
+  {
+   "id": 37818,
+   "name": "Josh",
+   "rank": 3,
+   "gw": 53,
+   "total": 520
+  },
+  {
+   "id": 37821,
+   "name": "Brahmes",
+   "rank": 4,
+   "gw": 28,
+   "total": 515
+  },
+  {
+   "id": 37820,
+   "name": "Asher",
+   "rank": 5,
+   "gw": 39,
+   "total": 512
+  },
+  {
+   "id": 37817,
+   "name": "Jamie",
+   "rank": 6,
+   "gw": 62,
+   "total": 510
+  },
+  {
+   "id": 37824,
+   "name": "Jack",
+   "rank": 7,
+   "gw": 37,
+   "total": 497
+  },
+  {
+   "id": 37823,
+   "name": "Louie",
+   "rank": 8,
+   "gw": 35,
+   "total": 473
+  }
+ ]
+}
